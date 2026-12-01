@@ -1,6 +1,6 @@
 ﻿/* StudyBoard — service worker: fa funzionare l'app anche offline.
    Quando modifichi i file dell'app, aumenta VERSION per forzare l'aggiornamento. */
-const VERSION = 'v14';
+const VERSION = 'v15';
 const CACHE = `studyboard-${VERSION}`;
 const SHELL = [
   './',
